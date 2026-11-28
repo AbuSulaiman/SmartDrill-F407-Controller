@@ -2,3 +2,6 @@
 *.d
 *.elf
 *.map
+
+.metadata/
+build/
