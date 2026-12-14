@@ -32,4 +32,3 @@ Src/system_stm32f4xx.c
 Src/xpt2046.c
 Startup/startup_stm32f407vetx.s
 Src/touch_ui.c
-Src/touch_ui.c
