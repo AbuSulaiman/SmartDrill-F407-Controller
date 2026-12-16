@@ -1,0 +1,8 @@
+../Drivers/CMSIS/Include/core_cm4.h:1775:22:__NVIC_ClearPendingIRQ	16	static
+../Src/motor_control.c:17:13:Gate_Off	8	static
+../Src/motor_control.c:26:13:Arm_Timer	16	static
+../Src/motor_control.c:39:6:Motor_Control_Init	8	static
+../Src/motor_control.c:47:6:Motor_SetSpeed	32	static,ignoring_inline_asm
+../Src/motor_control.c:56:6:Motor_SetRunning	32	static,ignoring_inline_asm
+../Src/motor_control.c:65:6:Motor_ZeroCross_Callback	16	static
+../Src/motor_control.c:78:6:Motor_TIM_Delay_Callback	32	static,ignoring_inline_asm

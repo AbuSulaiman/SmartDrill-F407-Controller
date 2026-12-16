@@ -1,0 +1,3 @@
+../Src/stm32f4xx_it.c:18:6:SVC_Handler	1
+../Src/stm32f4xx_it.c:20:6:DebugMon_Handler	1
+../Src/stm32f4xx_it.c:22:6:PendSV_Handler	1

@@ -1,0 +1,7 @@
+../Src/ili9341.c:7:13:ILI9341_Write_Cmd	1
+../Src/ili9341.c:11:13:ILI9341_Write_Data	1
+../Src/ili9341.c:15:13:ILI9341_Set_Address_Window	1
+../Src/ili9341.c:31:6:ILI9341_Init	1
+../Src/ili9341.c:66:6:ILI9341_FillRectangle	8
+../Src/ili9341.c:83:6:ILI9341_DrawChar	10
+../Src/ili9341.c:103:6:ILI9341_DrawString	2

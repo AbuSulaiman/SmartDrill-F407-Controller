@@ -1,0 +1,4 @@
+../Src/xpt2046.c:15:17:XPT2046_Read_ADC	32	static
+../Src/xpt2046.c:27:13:XPT2046_Read_Filtered	32	static
+../Src/xpt2046.c:40:9:XPT2046_IsTouched	8	static
+../Src/xpt2046.c:44:9:XPT2046_Get_Touch_Calibrated	24	static

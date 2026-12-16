@@ -1,0 +1,4 @@
+../Src/tim.c:31:6:MX_TIM2_Init	4
+../Src/tim.c:71:6:MX_TIM3_Init	4
+../Src/tim.c:114:6:HAL_TIM_Base_MspInit	3
+../Src/tim.c:144:6:HAL_TIM_Base_MspDeInit	3

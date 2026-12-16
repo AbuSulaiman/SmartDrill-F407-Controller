@@ -30,7 +30,11 @@ SRAM_HandleTypeDef hsram1;
 /* FSMC initialization function */
 void MX_FSMC_Init(void)
 {
-  /* USER CODE BEGIN FSMC_Init 0 */
+  
+  __HAL_RCC_FSMC_CLK_ENABLE();
+  __HAL_RCC_GPIOD_CLK_ENABLE();
+  __HAL_RCC_GPIOE_CLK_ENABLE();
+/* USER CODE BEGIN FSMC_Init 0 */
 
   /* USER CODE END FSMC_Init 0 */
 
@@ -222,3 +226,4 @@ void HAL_SRAM_MspDeInit(SRAM_HandleTypeDef* sramHandle){
 /**
   * @}
   */
+
